@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration</title>
+<style>
+h1 {
+	text-align: center;
+	color: blue;
+}
+
+table {
+	border-collapse: collapse;
+	width: 600px;
+	margin: auto;
+}
+
+th, td {
+	text-align: left;
+	padding: 8px;
+}
+
+tr:nth-child(even) {
+	background-color: #f2f2f2
+}
+
+th {
+	background-color: #04AA6D;
+	color: white;
+}
+</style>
+</head>
+<body>
+
+</body>
+</html>

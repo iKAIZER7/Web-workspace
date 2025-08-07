@@ -1,0 +1,11 @@
+package com.coforge.training.hibernateweb;
+//Hibernate5 Implementation of Session Factory Object
+
+
+public class EmployeeDAO {
+	
+	
+	
+	
+
+}

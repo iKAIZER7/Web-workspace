@@ -1,0 +1,5 @@
+package com.coforge.training.employeecrud.model;
+
+public class Employee {
+
+}

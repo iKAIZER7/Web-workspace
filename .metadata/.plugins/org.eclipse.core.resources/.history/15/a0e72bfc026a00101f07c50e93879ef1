@@ -1,0 +1,17 @@
+package com.coforge.training.hibernatedemo;
+/*
+ * Entity class for Hibernate using Annotation Configuration
+ */
+
+import jakarta.persistence.*;
+
+@Entity
+public class Student {
+
+	 
+	@ID
+	private int rollNumber;
+	 private String name,branch;
+    private double marks;
+
+}

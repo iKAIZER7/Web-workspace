@@ -1,0 +1,6 @@
+#Tomcat publish data
+#Tue Jul 29 10:45:37 IST 2025
+org.eclipse.jst.j2ee.server\:hibernate-web=C\:\\Users\\Vivek.Patel\\Downloads\\apache-tomcat-10.1.43\\apache-tomcat-10.1.43\\wtpwebapps\\hibernate-web
+org.eclipse.jst.jee.server\:ShopStop=C\:\\Users\\Vivek.Patel\\Downloads\\apache-tomcat-10.1.43\\apache-tomcat-10.1.43\\wtpwebapps\\ShopStop
+org.eclipse.jst.jee.server\:employee-crud=C\:\\Users\\Vivek.Patel\\Downloads\\apache-tomcat-10.1.43\\apache-tomcat-10.1.43\\wtpwebapps\\employee-crud
+org.eclipse.jst.jee.server\:hello-world=C\:\\Users\\Vivek.Patel\\Downloads\\apache-tomcat-10.1.43\\apache-tomcat-10.1.43\\wtpwebapps\\hello-world

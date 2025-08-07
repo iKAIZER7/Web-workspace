@@ -1,0 +1,57 @@
+package com.coforge.training.hibernateweb;
+
+import java.io.IOException;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+import jakarta.servlet.annotation.WebServlet;
+
+/**
+ * Servlet implementation class RegisterServlet
+ */
+@WebServlet(name="hello", urlPatterns= {"/hello"})
+
+
+public class RegisterServlet extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    /**
+     * @see HttpServlet#HttpServlet()
+     */
+    public RegisterServlet() {
+        super();
+        // TODO Auto-generated constructor stub
+    }
+
+	/**
+	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
+	 */
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		String userName = request.getParameter("userName");
+        String password = request.getParameter("password1");
+        String email = request.getParameter("email");
+        String phone = request.getParameter("phone"); 
+        String city = request.getParameter("city");
+ 
+               	
+        try {
+            UserDAO userDAO = new UserDAO();
+            userDAO.addUserDetails(userName, password, email, phone, city);
+            response.sendRedirect("success.jsp");
+        } catch (Exception e) {
+ 
+            e.printStackTrace();
+        }
+	}
+
+	/**
+	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
+	 */
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		// TODO Auto-generated method stub
+		doGet(request, response);
+	}
+
+}

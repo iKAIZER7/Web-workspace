@@ -1,0 +1,9 @@
+package com.coforge.training.hibernatedemo;
+
+public class Student {
+	
+	 private int rollNumber;
+	 private String name,branch;
+    private double marks;
+
+}

@@ -1,0 +1,38 @@
+package com.coforge.training.hibernatedemo;
+
+import org.hibernate.Session;
+import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
+import org.hibernate.cfg.Configuration;
+
+public class ProductApp {
+
+	public static void main(String[] args) {
+		Configuration cfg=new Configuration();
+    	cfg.configure("hibernate.cfg.xml");
+    	
+    	SessionFactory sf=cfg.buildSessionFactory();
+    	
+    	Session session=sf.openSession();
+    	Transaction t=session.beginTransaction();
+    	
+    	
+    	Product p1=new Product("Hp Printer","Laser Print Quality",25000.0f);
+    	 Employee e1=new Employee();
+    	 e1.setId(106);
+    	 e1.setFirstName("Till");
+    	 e1.setLastName("Badmosh");
+    	 e1.setDept("Java");
+    	 e1.setSalary(80000.0f);
+    	 
+    	 session.persist(e1);
+    	 t.commit();
+    	
+    	 
+        System.out.println( "Data Successfully Saved to Database." );
+        session.close();
+        sf.close();
+
+	}
+
+}

@@ -1,0 +1,5 @@
+package com.coforge.training.hibernateweb;
+
+public class Candidate {
+
+}

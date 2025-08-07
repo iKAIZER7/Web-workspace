@@ -1,0 +1,12 @@
+package com.coforge.training.hibernateweb;
+
+public class UserDAO {
+
+	public void addUserDetails(String userName, String password, String email, String phone, String city) {
+		// TODO Auto-generated method stub
+		
+	}
+	
+	
+
+}

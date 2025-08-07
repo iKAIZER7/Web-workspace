@@ -1,0 +1,13 @@
+package com.coforge.training.hibernatedemo;
+
+/**
+ * Hibernate program to persist Employee Object using XML Configuration
+ *
+ */
+public class EmployeeApp 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

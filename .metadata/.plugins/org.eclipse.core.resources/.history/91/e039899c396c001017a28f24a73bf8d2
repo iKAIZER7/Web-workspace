@@ -1,0 +1,7 @@
+package com.coforge.training.hibernateweb;
+//Inheritance Mapping
+public class Candidate extends Person {
+	
+	
+
+}

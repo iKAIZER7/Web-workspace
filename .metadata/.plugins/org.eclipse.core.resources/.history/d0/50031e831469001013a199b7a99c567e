@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Coforge Technologies J2EE CRUD</title>
+</head>
+<body style="background-color:fuchsia ; text-align: center; color:lime;">
+<h1>Coforge Technologies - J2EE CRUD Application</h1>
+	<p>Welcome to the J2EE CRUD application developed by Coforge Technologies.</p>
+	<p>This application demonstrates basic CRUD operations using Java EE technologies.</p>
+	
+	
+	<IMG SRC="images/coforgelogo.jpeg" width="25%" height="50%" alt="coforge logo">
+	<h2>Employee Management System</h2>
+</body>
+</html>
